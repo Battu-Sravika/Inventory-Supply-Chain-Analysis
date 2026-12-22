@@ -22,37 +22,23 @@ The main objective of this project is to understand supply chain performance thr
 - Data Visualization
 - Data Analysis
 
-📂 Project Files
+## 📊 Dashboard Preview
 
-- "Inventory_SupplyChain_Dataset.csv" – Dataset used for the analysis.
-- "Inventory and supply chain management.pbix" – Power BI dashboard project file.
-- "without filter.png" – Main dashboard screenshot.
-- "filter1.png" – Dashboard with Filter 1.
-- "filter2.png" – Dashboard with Filter 2.
-- "filter3.png" – Dashboard with Filter 3.
-- "filter4.png" – Dashboard with Filter 4.
+### Main Dashboard (Without Filter)
+![Main Dashboard](<without filter.png>)
 
-📈 Dashboard Preview
+### Filter 1
+![Filter 1](filter1.png)
 
-1. Main Dashboard (Without Filter)
+### Filter 2
+![Filter 2](filter2.png)
 
-"Main Dashboard" (without filter.png)
+### Filter 3
+![Filter 3](filter3.png)
 
-2. Dashboard with Filter 1
+### Filter 4
+![Filter 4](filter4.png)
 
-"Dashboard Filter 1" (filter1.png)
-
-3. Dashboard with Filter 2
-
-"Dashboard Filter 2" (filter2.png)
-
-4. Dashboard with Filter 3
-
-"Dashboard Filter 3" (filter3.png)
-
-5. Dashboard with Filter 4
-
-"Dashboard Filter 4" (filter4.png)
 
 🔍 Key Dashboard Visualizations
 
